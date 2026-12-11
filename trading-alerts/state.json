@@ -29,9 +29,9 @@
   "EUR/USD_rsi_oversold": 1796943950.966662,
   "INFY.NS_rsi_oversold": 1796874664.0271306,
   "INFY.NS_ma_bearish": 1796894749.8083599,
-  "INFY.NS_breakout_down": 1796874356.3053837,
+  "INFY.NS_breakout_down": 1796960757.9350424,
   "TCS.NS_breakout_down": 1796874355.7158666,
-  "RELIANCE.NS_breakout_down": 1796895654.1138992,
+  "RELIANCE.NS_breakout_down": 1796960757.4792116,
   "TCS.NS_rsi_oversold": 1796874663.560184,
   "TCS.NS_ma_bearish": 1796894749.3144808,
   "HDFCBANK.NS_breakout_down": 1796959878.0169446,
@@ -52,5 +52,5 @@
   "TCS.NS_rsi_overbought": 1796801749.7988245,
   "HDFCBANK.NS_rsi_overbought": 1796705458.8888133,
   "RELIANCE.NS_rsi_overbought": 1795684557.786926,
-  "HDFCBANK.NS_rsi_oversold": 1796794545.6852143
+  "HDFCBANK.NS_rsi_oversold": 1796960758.2339802
 }
