@@ -23,7 +23,7 @@
   "GBP/USD_ma_bullish": 1798610154.1455312,
   "ETH-USD_rsi_oversold": 1798541460.4331598,
   "EUR/USD_breakout_down": 1798573270.4251347,
-  "GBP/USD_breakout_down": 1798573567.7884862,
+  "GBP/USD_breakout_down": 1798616780.1167035,
   "USD/JPY_ma_bullish": 1798601156.6364198,
   "GBP/USD_rsi_oversold": 1798573270.6950195,
   "EUR/USD_rsi_oversold": 1798573270.2053568,
@@ -31,7 +31,7 @@
   "INFY.NS_ma_bearish": 1798521958.4877985,
   "INFY.NS_breakout_down": 1798530667.9939747,
   "TCS.NS_breakout_down": 1798534572.533513,
-  "RELIANCE.NS_breakout_down": 1798527351.261717,
+  "RELIANCE.NS_breakout_down": 1798616781.0921307,
   "TCS.NS_rsi_oversold": 1798534265.2944856,
   "TCS.NS_ma_bearish": 1798529154.1706812,
   "HDFCBANK.NS_breakout_down": 1798614353.8162863,
@@ -52,5 +52,5 @@
   "TCS.NS_rsi_overbought": 1798602367.496663,
   "HDFCBANK.NS_rsi_overbought": 1797579666.5478344,
   "RELIANCE.NS_rsi_overbought": 1798604166.2043157,
-  "HDFCBANK.NS_rsi_oversold": 1798613178.0681095
+  "HDFCBANK.NS_rsi_oversold": 1798616781.6490104
 }
